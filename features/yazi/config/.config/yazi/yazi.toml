@@ -1,0 +1,38 @@
+# General-purpose Yazi configuration
+# Copy to ~/.config/yazi/yazi.toml (or the platform-specific Yazi config directory).
+
+[mgr]
+# Balanced three-pane layout: parent / current / preview.
+ratio = [1, 4, 3]
+
+# Natural sorting keeps numbered names in intuitive order (e.g. 2 before 10).
+sort_by = "natural"
+sort_sensitive = false
+sort_reverse = false
+sort_dir_first = true
+sort_translit = false
+
+# Show file sizes alongside names; directories are not recursively sized by default.
+linemode = "size"
+show_hidden = true
+show_symlink = true
+scrolloff = 5
+
+[preview]
+wrap = "no"
+tab_size = 4
+# Keep image previews useful without allowing them to dominate very wide panes.
+max_width = 1200
+max_height = 1600
+image_delay = 30
+image_filter = "triangle"
+image_quality = 80
+
+[input]
+cursor_blink = false
+
+[which]
+sort_by = "key"
+sort_sensitive = false
+sort_reverse = false
+sort_translit = false

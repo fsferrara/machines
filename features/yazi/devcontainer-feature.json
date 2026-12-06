@@ -1,7 +1,7 @@
 {
-    "id": "cliamp",
+    "id": "yazi",
     "version": "1.0.0",
-    "name": "my feature cliamp",
+    "name": "my feature yazi",
     "dependsOn": {
         "./core": {}
     }
