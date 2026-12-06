@@ -1,5 +1,4 @@
 # General-purpose Yazi configuration
-# Copy to ~/.config/yazi/yazi.toml (or the platform-specific Yazi config directory).
 
 [mgr]
 # Balanced three-pane layout: parent / current / preview.
@@ -17,9 +16,12 @@ linemode = "size"
 show_hidden = true
 show_symlink = true
 scrolloff = 5
+# Enable full mouse interactions (click to enter/select, scroll to navigate)
+mouse_events = ["click", "scroll"]
 
 [preview]
-wrap = "no"
+# Wrap long lines in text previews to prevent horizontal clipping
+wrap = "yes"
 tab_size = 4
 # Keep image previews useful without allowing them to dominate very wide panes.
 max_width = 1200
@@ -36,3 +38,39 @@ sort_by = "key"
 sort_sensitive = false
 sort_reverse = false
 sort_translit = false
+
+[select]
+open_title = "Open with:"
+open_offset = [0, 1, 50, 7]
+
+[plugin]
+# Custom previewers for rich file inspection
+prepend_previewers = [
+	# Preview archive contents without extracting
+	{ mime = "application/*zip", run = "archive" },
+	{ mime = "application/x-tar", run = "archive" },
+	{ mime = "application/x-bzip2", run = "archive" },
+	{ mime = "application/x-7z-compressed", run = "archive" },
+	{ mime = "application/x-rar", run = "archive" },
+	# Render PDF first page as image preview
+	{ mime = "application/pdf", run = "pdf" },
+]
+
+[opener]
+edit = [
+	{ run = '${EDITOR:-nvim} "$@"', desc = "Edit", block = true, for = "unix" },
+]
+open = [
+	{ run = 'xdg-open "$1"', desc = "Open", for = "linux" },
+	{ run = 'open "$@"', desc = "Open", for = "macos" },
+]
+
+[open]
+rules = [
+	{ name = "*/", use = [ "folder", "open" ] },
+	{ mime = "text/*", use = [ "edit", "open" ] },
+	{ mime = "image/*", use = [ "open" ] },
+	{ mime = "video/*", use = [ "open" ] },
+	{ mime = "audio/*", use = [ "open" ] },
+	{ mime = "*", use = [ "open", "edit" ] },
+]
