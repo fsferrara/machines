@@ -23,7 +23,7 @@
     "./features/neovim": {},
     "./features/aws": {},
     "./features/opencode": {},
-    "./private": {}
+    "./features/private": {}
   },
   "overrideFeatureInstallOrder": [
     "./core",
@@ -38,7 +38,7 @@
     "./features/neovim",
     "./features/aws",
     "./features/opencode",
-    "./private"
+    "./features/private"
   ],
   "workspaceMount": "source=${localWorkspaceFolder},target=/home/user/machines,type=bind,consistency=delegated",
   "workspaceFolder": "/home/user/machines",
