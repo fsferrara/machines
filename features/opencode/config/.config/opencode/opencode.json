@@ -5,24 +5,6 @@
     "*": "allow"
   },
   "provider": {
-    "openrouter": {
-      "name": "OpenRouter",
-      "npm": "@ai-sdk/openai-compatible",
-      "options": {
-        "baseURL": "https://openrouter.ai/api/v1"
-      },
-      "models": {
-        "openrouter/free": {
-          "name": "openrouter/free",
-          "tool_call": true,
-          "attachment": true,
-          "modalities": {
-            "input": ["text", "image"],
-            "output": ["text"]
-          }
-        }
-      }
-    },
     "lmstudio": {
       "npm": "@ai-sdk/openai-compatible",
       "name": "LM Studio (local)",
@@ -41,28 +23,28 @@
           }
         }
       }
+    },
+    "openrouter": {
+      "name": "OpenRouter",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://openrouter.ai/api/v1"
+      },
+      "models": {
+        "openrouter/free": {
+          "name": "openrouter/free",
+          "tool_call": true,
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        }
+      }
     }
   },
   "disabled_providers": [
     "opencode",
-    "opencode-go",
-    "anthropic",
-    "openai",
-    "google",
-    "mistral",
-    "groq",
-    "xai",
-    "deepseek",
-    "amazon-bedrock",
-    "azure",
-    "github",
-    "gitlab",
-    "cloudflare",
-    "togetherai",
-    "perplexity",
-    "cerebras",
-    "fireworks",
-    "deepinfra",
-    "ollama"
+    "opencode-go"
   ]
 }

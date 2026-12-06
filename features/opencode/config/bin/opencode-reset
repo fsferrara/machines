@@ -3,5 +3,12 @@
 set -e
 set -u
 
-rm -rf ~/.cache/opencode
-rm -rf ~/.local/share/opencode
+opencode-clean-cache
+
+printf "Cleaning OpenCode state directory...\n"
+STATE_DIR=$(opencode debug paths state 2>/dev/null || echo "/tmp/opencode")
+rm -rf "${STATE_DIR:?}"/* 2>/dev/null || true
+
+printf "Cleaning OpenCode data directory...\n"
+DATA_DIR=$(opencode debug paths data 2>/dev/null || echo "/tmp/opencode")
+rm -rf "${DATA_DIR:?}"/* 2>/dev/null || true

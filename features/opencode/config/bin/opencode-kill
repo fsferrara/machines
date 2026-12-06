@@ -3,5 +3,17 @@
 set -e
 set -u
 
-pkill -f "opencode serve"
-sleep 1 && opencode auth list
+
+echo "Stopping OpenCode background service..."
+opencode service stop 2>/dev/null || true
+sleep 1
+
+echo "Killing any remaining OpenCode processes..."
+# Match opencode binary/node processes without killing this script itself
+pkill -9 -f "[o]pencode" 2>/dev/null || true
+
+opencode-clean-cache
+
+echo "Starting fresh OpenCode service..."
+opencode service start
+opencode service status
