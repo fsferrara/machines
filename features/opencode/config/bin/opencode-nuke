@@ -6,5 +6,5 @@ set -u
 rm -rf ~/.cache/opencode
 rm -rf ~/.local/share/opencode
 
-rm ~/.my-shell-conf/confs/generic/opencode.sh
+rm -f ~/.my-shell-conf/confs/generic/opencode.sh
 rm -rf ~/.config/opencode
