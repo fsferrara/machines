@@ -1,0 +1,7 @@
+#! /usr/bin/env sh
+
+set -e
+set -u
+
+pkill -f "opencode serve"
+sleep 1 && opencode auth list
