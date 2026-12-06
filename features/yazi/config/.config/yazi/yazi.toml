@@ -67,7 +67,7 @@ open = [
 
 [open]
 rules = [
-	{ name = "*/", use = [ "folder", "open" ] },
+	{ url = "*/", use = [ "folder", "open" ] },
 	{ mime = "text/*", use = [ "edit", "open" ] },
 	{ mime = "image/*", use = [ "open" ] },
 	{ mime = "video/*", use = [ "open" ] },
