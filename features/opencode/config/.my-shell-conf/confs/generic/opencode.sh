@@ -11,3 +11,6 @@ fi
 
 # Disables free models in OpenCode
 OPENCODE_DISABLE_FREE_MODELS=1
+
+# Allows OpenCode to download LSP servers automatically
+OPENCODE_DISABLE_LSP_DOWNLOAD=false

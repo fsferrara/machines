@@ -1,0 +1,12 @@
+#! /usr/bin/env sh
+
+set -e
+set -u
+
+
+# Python
+npm install -g pyright
+npm install -g typescript-language-server typescript
+
+# TypeScript
+npm install -g pyright typescript-language-server typescript
