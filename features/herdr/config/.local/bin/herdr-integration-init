@@ -1,0 +1,7 @@
+#! /usr/bin/env bash
+
+herdr integration install claude
+herdr integration install codex
+herdr integration install copilot
+herdr integration install pi
+herdr integration install opencode
