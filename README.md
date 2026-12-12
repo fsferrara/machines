@@ -14,7 +14,10 @@ From the repository root, install core and refresh the shared scripts:
 ./install.sh
 ```
 
-Then install each feature you need with `./features/<name>/install.sh`.
+This installs core first, then installs all features listed in the
+[devcontainer configuration](.devcontainer/devcontainer.json).
+
+To install a single feature manually, use `./features/<name>/install.sh`.
 Direct shell installs require core to be installed first. In the
 [devcontainer](.devcontainer/devcontainer.json), feature metadata declares this
 dependency and core is installed first.
