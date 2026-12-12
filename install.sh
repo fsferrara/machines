@@ -29,6 +29,11 @@ for feature in "${SCRIPT_DIR}/features/"*/; do
 done
 
 
+######################
+# ESSENTIAL FEATURES #
+######################
+#TODO: install the same set of features mentioned in .devcontainer/devcontainer.json
+
 ########
 # DONE #
 ########
