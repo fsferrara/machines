@@ -27,25 +27,6 @@
           }
         }
       }
-    },
-    "openrouter": {
-      "name": "OpenRouter",
-      "npm": "@ai-sdk/openai-compatible",
-      "options": {
-        "baseURL": "https://openrouter.ai/api/v1"
-      },
-      "models": {
-        "openrouter/free": {
-          "name": "openrouter/free",
-          "reasoning": true,
-          "tool_call": true,
-          "attachment": true,
-          "modalities": {
-            "input": ["text", "image"],
-            "output": ["text"]
-          }
-        }
-      }
     }
   },
   "disabled_providers": [
