@@ -21,6 +21,10 @@
           "reasoning": true,
           "tool_call": true,
           "attachment": true,
+          "limit": {
+            "context": 1048576,
+            "output": 16384
+          },
           "modalities": {
             "input": ["text", "image"],
             "output": ["text"]
